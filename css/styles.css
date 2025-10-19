@@ -1,0 +1,789 @@
+* {
+	padding: 0px;
+	margin: 0px;
+	box-sizing: border-box;
+}
+textarea {
+	resize: none;
+}
+.navBarCss {
+	position: fixed;
+	top: 0px;
+	padding: 0px;
+	z-index: 9;
+}
+.letterColor {
+	color: #000;
+}
+.imgCarousel .carousel-inner {
+	height: 70vh;
+	width: 100%;
+}
+.imgCarousel .carousel-inner {
+	height: 70vh;
+	width: 100%;
+}
+.imgCarousel .carousel-inner {
+	height: 70vh;
+	width: 100%;
+}
+.imgCarousel .carousel-inner .bgc1 {
+	background-image: url('../img/shoes.jpg');
+	height: 100%;
+	width: 100%;
+	background-position: center;
+	background-size: cover;
+	background-repeat: no-repeat;
+	background-color: linear-gradient(90deg, #fff);
+}
+.imgCarousel .carousel-inner .bgc2 {
+	background-image: url('../img/shoes3.jpg');
+	height: 100%;
+	width: 100%;
+	background-position: center;
+	background-size: cover;
+	background-repeat: no-repeat;
+}
+.imgCarousel .carousel-inner .bgc3 {
+	background-image: url('../img/shoes4.jpg');
+	height: 100%;
+	width: 100%;
+	background-position: center;
+	background-size: cover;
+	background-repeat: no-repeat;
+}
+nav {
+	border-top: 4px solid #000;
+}
+.finally {
+	border-bottom: 3px solid #000;
+	background-color: rgba(250, 250, 250, .8);
+	backdrop-filter: blur(10px);
+	height: 15vh;
+}
+.btnModalMenu1 {
+	border: 1px solid #ffffffbd;
+	border-radius: 15%;
+	background-color: rgb(185, 176, 176, .6);
+	transform: rotate(180deg);
+	transition: transform .5s ease, border-radius .5s ease;
+}
+.btnModalMenu1:hover {
+	transform: rotate06(90deg);
+	border-radius: 80%;
+	transition: transform .5s ease, border-radius .5s ease;
+}
+.btnContainer .btnModalMenu {
+	border: none;
+	background: none;
+	transform: rotate(180deg);
+	transition: transform .5s ease;
+}
+.btnContainer .btnModalMenu:hover {
+	transform: rotate(90deg);
+	transition: transform .5s ease;
+}
+.btnContainer .btnModalMenu .st0{
+	stroke: #a6a4a4;
+	fill: rgba(255, 255, 255, 0.4);
+}
+.btnModalMenu0 {
+	background: none;
+	border: none;
+}
+.btnChat {
+	background: none;
+	border: 2px solid #fff;
+	border-radius: 100%;
+	background-color: rgba(219, 219, 219, 1);
+	transition: background .5s ease;
+}
+.btnChat:hover{
+	background-color: rgba(162, 170, 168, 0.4);
+	transition: background .5s ease;
+}
+
+
+.btnSC {
+	background: none;
+	border: none;
+	border: 2px solid #fff;
+	border-radius: 100%;
+	background-color: #d6d0d0;
+	transition: background .5s ease;
+}
+.btnSC:hover {
+	background-color: rgba(20, 140, 20, .3);
+	transition: background .5s ease;
+}
+
+.formHeader {
+	height: 9vh;
+	width: 100%;
+}
+
+.background-nav-css {
+	border-bottom: 3px solid #000;
+}
+
+.buttonNav {
+	border: none;
+	background-color: #fff;
+	padding: 10px;
+	border: 3px solid #000;
+	border-radius: 7px;
+	margin-left: 5px;
+}
+
+#select {
+	border-bottom: 3px solid #248EFF;
+	padding: 30px;
+}
+
+form label {
+	color: #248EFF;
+	font-size: 2 0px;
+	font-weight: 500;
+}
+.divBtn {
+	height: 7vh;
+	border-radius: 0% 0% 100% 100%;
+	border-bottom: 5px solid #000;
+}
+.divBtn button {
+	font-size: 18px;
+	font-weight: 625;
+	height: 40px;
+	width: 110px;
+	background-color: rgba(250, 250, 250, 1.0);
+	border: 4px solid #000;
+	border-radius: 15px;
+}
+
+body {
+	background-color: rgba(128, 128, 128, .1);
+}
+
+.modalCss {
+	display: none;
+	position: absolute;
+	z-index: 10;
+	top: 0;
+	left: 0;
+	bottom: 1px;
+	right: 0;
+	position: fixed;
+	height: 100vh;
+	width: 100%;
+}
+.contentModal {
+	height: 90vh;
+	width: 90%;
+	box-shadow: 14px 14px 14px #000;
+	background-color: rgba(250, 250, 250, .8);
+	backdrop-filter: blur(10px);
+}
+.modalCssChat {
+	display: none;
+	position: absolute;
+	z-index: 10;
+	top: 0;
+	left: 0;
+	bottom: 1px;
+	right: 0;
+	position: fixed;
+	height: 100vh;
+	width: 100%;
+}
+.modalCssMenu {
+	position: absolute;
+	z-index: 10;
+	top: 0;
+	left: 0;
+	bottom: 1px;
+	right: 0;
+	position: fixed;
+	height: 100vh;
+	width: 30%;
+	transform: translateX(-1000px);
+}
+
+@media (max-width: 390px) {
+		.modalCssMenu {
+		position: absolute;
+		z-index: 2;
+		top: 0;
+		left: 0;
+		bottom: 1px;
+		right: 0;
+		position: fixed;
+		height: 100vh;
+		width: 80%;
+		transform: translateX(-1000px);
+	}
+}
+
+.contentModalChat {
+	height: 90vh;
+	width: 90%;
+	box-shadow: 14px 14px 14px #000;
+	background-color: rgba(250, 250, 250, .7);
+	backdrop-filter: blur(10px);
+}
+.btnModal {
+	background-color: #000;
+	border: 3px solid #248EFF;
+	border-radius: 100%;
+	transition: background .5s ease;
+}
+.btnModal:hover {
+	background-color: rgba(200, 0, 0, .3);
+}
+.btnModalChat {
+	background-color: #000;
+	border: 3px solid #248EFF;
+	border-radius: 100%;
+	transition: background .5s ease;
+}
+.btnModalChat:hover {
+	background-color: rgba(250, 0, 0, .5);
+	transition: background .5s ease;
+}
+.contentModalMenu {
+	height: 100vh;
+	width: 100%;
+	box-shadow: 14px 14px 14px #000;
+}
+.colorMenu {
+	background-color: rgba(250, 250, 250, .4);
+	backdrop-filter: blur(10px);
+}
+
+.containerMenuItems .menuList .menuItems {
+ 	background-color: rgba(250, 250, 250, .4);
+ 	border-radius: 10px;
+ 	border: 2px solid #fff;
+ 	transition: background .5s ease;
+}
+
+.containerMenuItems .menuList {
+	margin: 0px;
+	padding: 0px;
+	width: 300px;
+}
+
+.containerMenuItems .menuList .menuItems {
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	margin: 20px 20px;
+	width: 90%;
+	height: 40px;
+}
+.containerMenuItems .menuList .menuItems svg {
+	fill: #000;
+}
+.containerMenuItems .menuList .loginRegister:hover {
+	background-color: rgba(25, 140, 20, .4);
+	transition: background .5s ease;
+}
+.containerMenuItems .menuList .settings:hover svg {
+	transform: rotate(360deg);
+	transition: transform .5s ease;
+}
+.containerMenuItems .menuList .settings:hover {
+	background-color: rgba(0, 0, 110, .4);
+	transition: background .5s ease;
+}
+.containerMenuItems .menuList .menuItems a {
+	color: #000;
+	margin: 10px;
+	font-weight: 500;
+	font-size: 15px;
+	list-style: none;
+	text-decoration: none;
+}
+#show1 {
+ display: block;
+ height: 28vh;
+ width: 500px;
+}
+
+
+#show2 {
+ display: block;
+ height: 28vh;
+ width: 500px;
+}
+
+#show3 {
+ display: block;
+ height: 28vh;
+ width: 500px;
+}
+#show4 {
+ display: block;
+ height: 28vh;
+ width: 500px;
+}
+
+.backgroundSpan {
+	border-bottom: 4px solid #248EFF;
+}
+
+.imgFix {
+	height: 50%;
+	border-bottom: 2px solid #000;
+}
+.imgFix img{
+	border-radius: 15px;
+}
+.card-body {
+	border-top: 2px solid #cdcdcd;
+	font-size: 13px;
+	padding-bottom: 0px;
+}
+.cardArticle {
+	border-radius: 10px;
+	border: 2px solid #000;
+	transition: border .5s ease;
+}
+.cardArticle:hover {
+	border: 2px solid #248EFF;
+	transition: border .5s ease;
+}
+.cardButton {
+	padding: 6px 15px;
+	border: 2px solid #cdcdcd;
+	background: none;
+	color: #000;
+	background-color: #fff;
+	border-radius: 15px;
+	transition: border-radius .5s ease, background .5s ease;
+	font-size: 10px;
+}
+.cardButton:hover {
+	border-radius: 20px;
+	background-color: #248EFF;
+	transition: border-radius .5s ease, background .5s ease;
+}
+.modalArticle {
+	display: none;
+	position: absolute;
+	z-index: 3;
+	top: 0;
+	left: 0;
+	height: 100vh;
+	width: 100%;
+	position: fixed;
+	z-index: 10;
+}
+.ShowArticle {
+	overflow-y: auto;
+	height: 90%;
+	width: 100%;
+	box-shadow: 10px 7px 10px #000;
+	border-radius: 15px;
+	background-color: rgba(250, 250, 250, .7);
+	backdrop-filter: blur(10px);	
+}
+
+.aticlesDiv {
+	height: 70vh;
+	width: 40%;
+}
+.imageOfArticle {
+	height: 80%;
+	width: 75%;
+}
+.aticlesComents {
+	overflow-y: auto;
+	height: 19vh;
+	width: 80%;
+}
+.descriptionArticles {
+	background-color: rgba(125, 125 125, rgba(128, 128, 128, .1));
+	border-radius: 20px;
+	height: 50vh;
+}
+.containerChat {
+	background-color: rgba(125, 125, 125, .1);
+	width: 100%;
+	height: 21vh;
+	border-radius: 20px;
+}
+.containerSendMessage {
+	width: 100px;
+}
+.myBorder {
+	border: 2px solid #fff;
+	border-radius: 15px;
+}
+.myBorder2 {
+	border: 2px solid #248EFF;
+	border-radius: 10px;
+}
+.myStyleBackground {
+	background-color: #000;
+}
+.myStyleBackground2 {
+	background-color: rgba(125, 125, 125, .1);
+	border-radius: 15px;
+}
+.myStyleBackgroundForBoxComments {
+	padding: 20px;
+	width: 50%;
+	background-color: rgba(128, 128, 128, .1);
+	border-radius: 15px 15px 15px 0px;
+}
+.myStyleBackgroundForBoxComments div {
+	color: #fff;
+	font-size: 19px;
+}
+.pendingIndicator {
+	margin-left: 8px;
+	color: #6c757d; /* muted */
+}
+.sentIndicator {
+	margin-left: 8px;
+	color: #28a745; /* green check */
+	font-weight: bold;
+}
+.failedIndicator {
+	margin-left: 8px;
+	color: #dc3545; /* red cross */
+	font-weight: bold;
+}
+.btn-retry {
+	margin-left: 8px;
+	background: transparent;
+	border: 1px solid rgba(0,0,0,0.1);
+	padding: 2px 6px;
+	border-radius: 6px;
+	cursor: pointer;
+	font-size: 12px;
+}
+.btn-retry:hover { background: rgba(0,0,0,0.04); }
+.pendingIndicator, .sentIndicator, .failedIndicator {
+	transition: opacity 200ms ease, transform 200ms ease;
+}
+.not-logged-message {
+	color: #333;
+	font-size: 14px;
+}
+.sendMessageArticle.disabled {
+	opacity: 0.5;
+	cursor: not-allowed;
+}
+.singleComment.confirmed .commentAuthor {
+	color: #0b5ed7;
+}
+.singleComment.failed {
+	opacity: 0.85;
+}
+.comentary {
+	border: none;
+	border: 3px solid #000;
+	border-radius: 30px;
+	height: 19vh;
+	width: 100%;
+}
+#shoesWrapperSections {
+	display: none;
+	margin-top: 200px;
+	height: 840px;
+}
+#shirtWrapperSections {
+	display: none;
+	margin-top: 200px;
+}
+#pantsWrapperSections {
+	display: none;
+	margin-top: 200px;
+}
+#formalWrapperSections {
+	display: none;
+	margin-top: 200px;
+}
+#shoesWrapperSections {
+	box-shadow: 6px 6px 16px #000;
+}
+#shoesWrapperSections .shoesSection1 {
+	background-image: url('../img/ads2.jpg');
+	background-size: cover;
+	background-position: center;
+	background-repeat: no-repeat;
+	height: 300px;
+	width: 630px;
+	border: 4px solid #000;
+	box-shadow: 6px 6px 16px #000;
+}
+.shoesDescriptions {
+	height: 100%;
+	width: 50%;
+}
+.forAllButtons {
+	font-weight: 555;
+	padding: 7px;
+	border: 3px solid #248EFF;
+	color: #fff;
+	background-color: none;
+	background-color: #000;
+	border-radius: 19%;
+	font-size: 10px;
+	transition: border-radius .5s ease ;
+}
+.forAllButtons:hover {
+	border-radius: 40%;
+	transition: border-radius .5s ease ;
+}
+.colorDescription {
+	color: #000;
+	margin: 10px;
+}
+.descriptionArcicle {
+	color: #000;
+	font-size: 25px;
+	font-weight: 550;
+}
+#shoesWrapperSections .shoesSection2 {
+	background-image: url('../img/banner1.jpg');
+	background-size: cover;
+	background-position: center;
+	background-repeat: no-repeat;
+	height: 400px;
+	width: 630px;
+	border: 4px solid #000;
+	box-shadow: 6px 6px 16px #000;
+}
+.shoesDescriptions2 {
+	height: 100%;
+	width: 50%;
+}
+#shoesWrapperSections .shoesSection3 {
+	background-image: url('../img/banner2.jpg');
+	background-position: center;
+	background-size: 100%;
+	background-repeat: no-repeat;
+	height: 300px;
+	width: 630px;
+	border: 4px solid #000;
+	box-shadow: 6px 6px 16px #000;
+}
+.shoesDescriptions3 {
+	height: 100%;
+	width: 50%;
+}
+#shoesWrapperSections .shoesSection4 {
+	background-image: url('../img/banner3.jpg');
+	background-size: cover;
+	background-position: center;
+	background-repeat: no-repeat;
+	height: 300px;
+	width: 630px;
+	border: 4px solid #000;
+	box-shadow: 6px 6px 16px #000;
+}
+.shoesDescriptions4 {
+	height: 100%;
+	width: 50%;
+}
+#shirtWrapperSections {
+	box-shadow: 6px 6px 16px #000;
+}
+#shirtWrapperSections .shirtSection1 {
+	background-image: url('../img/ads3.jpg');
+	background-size: cover;
+	background-position: center;
+	background-repeat: no-repeat;
+	height: 300px;
+	width: 630px;
+	border: 4px solid #000;
+	box-shadow: 6px 6px 16px #000;
+}
+#shirtWrapperSections .shirtSection2 {
+	background-image: url('../img/ads1.jpg');
+	background-size: cover;
+	background-position: center;
+	background-repeat: no-repeat;
+	height: 300px;
+	width: 630px;
+	border: 4px solid #000;
+	box-shadow: 6px 6px 16px #000;
+}
+#shirtWrapperSections .shirtSection3 {
+	background-image: url('../img/ads4.jpg');
+	background-size: cover;
+	background-position: center;
+	background-repeat: no-repeat;
+	height: 300px;
+	width: 630px;
+	border: 4px solid #000;
+	box-shadow: 6px 6px 16px #000;
+}
+#shirtWrapperSections .shirtSection4 {
+	background-image: url('../img/ads1.jpg');
+	background-size: cover;
+	background-position: center;
+	background-repeat: no-repeat;
+	height: 300px;
+	width: 630px;
+	border: 4px solid #000;
+	box-shadow: 6px 6px 16px #000;
+}
+#pantsWrapperSections {
+	box-shadow: 6px 6px 16px #000;
+}
+#pantsWrapperSections .pantsSection1 {
+	background-image: url('../img/ads2.jpg');
+	background-size: cover;
+	background-position: center;
+	background-repeat: no-repeat;
+	height: 300px;
+	width: 630px;
+	border: 4px solid #000;
+	box-shadow: 6px 6px 16px #000;
+}
+#pantsWrapperSections .pantsSection2 {
+	background-image: url('../img/ads1.jpg');
+	background-size: cover;
+	background-position: center;
+	background-repeat: no-repeat;
+	height: 300px;
+	width: 630px;
+	border: 4px solid #000;
+	box-shadow: 6px 6px 16px #000;
+}
+#pantsWrapperSections .pantsSection3 {
+	background-image: url('../img/ads1.jpg');
+	background-size: cover;
+	background-position: center;
+	background-repeat: no-repeat;
+	height: 300px;
+	width: 630px;
+	border: 4px solid #000;
+	box-shadow: 6px 6px 16px #000;
+}
+#pantsWrapperSections .pantsSection4 {
+	background-image: url('../img/ads1.jpg');
+	background-size: cover;
+	background-position: center;
+	background-repeat: no-repeat;
+	height: 300px;
+	width: 630px;
+	border: 4px solid #000;
+	box-shadow: 6px 6px 16px #000;
+}
+
+.buttonShoes {
+	background-color: rgba(250, 250, 250, 1.0);
+	border: 3px solid #000;
+	width: 100px;
+	height: 35px;
+}
+#formalWrapperSections {
+	box-shadow: 6px 6px 16px #000;
+}
+#formalWrapperSections .formalSection1 {
+	background-image: url('../img/ads2.jpg');
+	background-size: cover;
+	background-position: center;
+	background-repeat: no-repeat;
+	height: 300px;
+	width: 630px;
+	border: 4px solid #000;
+	box-shadow: 6px 6px 16px #000;
+}
+#formalWrapperSections .formalSection2 {
+	background-image: url('../img/ads1.jpg');
+	background-size: cover;
+	background-position: center;
+	background-repeat: no-repeat;
+	height: 300px;
+	width: 630px;
+	border: 4px solid #000;
+	box-shadow: 6px 6px 16px #000;
+}
+#formalWrapperSections .formalSection3 {
+	background-image: url('../img/ads1.jpg');
+	background-size: cover;
+	background-position: center;
+	background-repeat: no-repeat;
+	height: 300px;
+	width: 630px;
+	border: 4px solid #000;
+	box-shadow: 6px 6px 16px #000;
+}
+#formalWrapperSections .formalSection4 {
+	background-image: url('../img/ads1.jpg');
+	background-size: cover;
+	background-position: center;
+	background-repeat: no-repeat;
+	height: 300px;
+	width: 630px;
+	border: 4px solid #000;
+	box-shadow: 6px 6px 16px #000;
+}
+
+.buttonShoes {
+	background-color: rgba(250, 250, 250, 1.0);
+	border: 3px solid #000;
+	width: 100px;
+	height: 35px;
+}
+
+.pantsDescriptions1 {
+	height: 100%;
+	width: 50%;
+}
+.pantsDescriptions2 {
+	height: 100%;
+	width: 50%;
+}
+.pantsDescriptions3 {
+	height: 100%;
+	width: 50%;
+}
+.pantsDescriptions4 {
+	height: 100%;
+	width: 50%;
+}
+.formalDescriptions1 {
+	height: 100%;
+	width: 50%;
+}
+.formalDescriptions2 {
+	height: 100%;
+	width: 50%;
+}
+.formalDescriptions3 {
+	height: 100%;
+	width: 50%;
+}
+.formalDescriptions4 {
+	height: 100%;
+	width: 50%;
+}
+.lastDiv {
+	background-color: #fff;
+	width: 100%;
+	height: 35vh;
+}
+.money svg {
+	width: 100px;
+}
+.truck svg {
+	width: 100px;
+}
+.box svg {
+	width: 100px;
+}
+.lastDiv .hijoFld {
+	width: 100%;
+}
+
+footer {
+	padding-bottom: 200px;
+}
+
+

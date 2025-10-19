@@ -1,0 +1,38 @@
+<?php
+echo "<div class='container-fluid d-flex justify-content-evenly'>";
+if ($show == 'zapatos') {
+    $sqlCheckShoes = "SELECT * FROM shoes";
+    $resultSqlCheckShoes = $conn->query($sqlCheckShoes);
+    if ($resultSqlCheckShoes->num_rows > 0) {
+        // Inicializa un contador para las tarjetas
+        $counter = 0;
+        echo "<div class='row mt-5 mb-5'>"; 
+        while($row = $resultSqlCheckShoes->fetch_assoc()) {
+            echo "<div class='col-4 mb-2'>";
+            echo "<div class='card zapatos'>";
+            echo "<div class='img-fluid d-flex justify-content-center'>";
+            echo "<img width='50%' height='50px' class='img-fluid' src='img/".$row['image']."'>";
+            echo "</div>";
+            echo "<div class='card-body'>";
+            echo "<h5 class='card-title text-center'>".$row['shoes_model']."</h5>";
+            echo "<p class='card-text text-center'>".$row['description']."</p>";
+            echo "</div>";
+            echo "<div class='d-flex justify-content-center align-items-center mt-2 mb-2'>";
+            echo "<button class='' onclick='viewArticle()'>view</button>";
+            echo "</div>";
+            echo "</div>"; // Cierra la tarjeta
+            echo "</div>"; // Cierra la columna
+            
+            // Incrementa el contador
+            $counter++;
+            
+            // Si el contador llega a 3, cierra la fila y abre una nueva
+            if ($counter % 3 == 0 && $counter < $resultSqlCheckShoes->num_rows) {
+                echo "</div><div class='row mt-5 mb-5'>";
+            }
+        }
+        echo "</div>"; // Cierra la última fila
+    }
+}
+echo "</div>"; // Cierra el contenedor
+?>

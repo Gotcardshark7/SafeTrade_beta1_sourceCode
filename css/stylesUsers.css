@@ -1,0 +1,146 @@
+* {
+	padding: 0px;
+	margin: 0px;
+	box-sizing: border-box;
+}
+.imgCarousel .carousel-inner {
+	height: 10vh;
+	width: 100%;
+}
+.infoUsersContainer {
+	margin-top: 20px;
+	border-bottom: 2px solid #c3c4c5;
+	border-radius: 0% 0% 15% 15%;
+	backdrop-filter: blur(10px);
+	background-color: rgb(119, 117, 117);
+}
+.infoUsers {
+	margin-top: 90px;
+	height: 20vh;
+	width: 100%;
+}
+.imageButton {
+	padding: 2px 5px;
+}
+.infoUsers .dataUsers ul {
+	list-style: none;
+}
+#changePhoto {
+	width: 100%;
+}
+
+.fontStyle {
+	font-size: 10px;
+}
+#profileImage {
+	max-width: 200px;
+	height: 160px;
+}
+label {
+	font-size: 20px;
+	font-weight: 550;
+	border-radius: 10px;
+	border: 2px solid #898585;
+	background-color: #fff8f8;
+	transition: border .5s ease;
+}
+label:hover {
+	border: none;
+	font-size: 20px;
+	font-weight: 550;
+	border-radius: 10px;
+	border: 2px solid #f9fbfe;
+	transition: border .5s ease;
+}
+label:hover {
+	cursor: pointer;
+}
+#sendImageUser {
+	background: none;
+	background-color: #ffffff;
+	font-weight: 550;
+	font-size: 10px;
+	border-radius: 12px;
+	padding: 5px;
+	border: 2px solid #000;
+	transition: .5s ease;
+}
+#sendImageUser:hover {
+	border: 2px solid #ffffff;
+	transition: .5s ease;
+}
+input[type="file" i] {
+	display: none;
+}
+.dashboard {
+	width: 100%;
+	height: 49vh;
+	border-radius: 20px;
+	border-top: 2px solid #c1c3c4;
+	border-bottom: 2px solid #c3c5c7;
+}
+.test-email {
+	color: #248EFF;
+}
+.bacgr-R-1 {
+	background-color: none;
+	padding: 10px;
+	border-radius: 20%;
+	transition: background-color .5s ease-out, border-radius .5s;
+}
+.bacgr-R-1:hover {
+	background-color: #248EFF;
+	border-radius: 50%;
+	transition: background-color .5s ease-out, border-radius .5s;
+}
+.bacgr-R-2 {
+	background-color: none;
+	padding: 10px;
+	border-radius: 20%;
+	transition: background-color .5s ease-out, border-radius .5s;
+}
+.bacgr-R-2:hover {
+	background-color: rgb(145, 14, 145);
+	border-radius: 30%;
+	transition: background-color .5s ease-out, border-radius .5s;
+}
+.bacgr-R-3 {
+	background-color: none;
+	border-radius: 20%;
+	padding: 10px;
+	transition: background-color .5s ease-out, border-radius .5s;
+}
+.bacgr-R-3:hover {
+	background-color: rgb(2, 173, 159);
+	border-radius: 50%;
+	transition: background-color .5s ease-out, border-radius .5s;
+}
+.bacgr-R-4 {
+	background-color: none;
+	padding: 10px;
+	border-radius: 20%;
+	transition: background-color .5s ease-out, border-radius .5s;
+}
+.bacgr-R-4:hover {
+	background-color: rgb(251, 252, 248);
+	border-radius: 50%;
+	transition: background-color .5s ease-out, border-radius .5s;
+}
+footer {
+	padding-bottom: 0px;
+}
+footer div {
+	width: 100%;
+}
+.containerAsideSpace .restSpace {
+	height: 50vh;
+	background-color: rgba(154, 154, 154, .6);
+	border: 2px solid rgb(252, 251, 251);
+	border-radius: 15px;
+}
+.containerAsideSpace .aside {
+	height: 50vh;
+	background-color: rgba(151, 151, 151, .6);
+	border: 2px solid rgb(247, 246, 246);
+	border-radius: 15px;
+}

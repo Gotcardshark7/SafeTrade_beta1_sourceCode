@@ -1,0 +1,77 @@
+[2025-10-16 21:09:01] Found upload key image with original name: IMG-20250421-WA0039.jpg
+[2025-10-16 21:09:01] Moved uploaded image to C:\laragon\www\seleccionar_menu2\includes/../img/IMG-20250421-WA003958263.jpg
+[2025-10-16 21:09:55] Found upload key image with original name: IMG-20250421-WA0039.jpg
+[2025-10-16 21:09:55] Moved uploaded image to C:\laragon\www\seleccionar_menu2\includes/../img/IMG-20250421-WA00396069.jpg
+[2025-10-16 21:13:10] Found upload key image with original name: IMG-20250330-WA0015.jpg
+[2025-10-16 21:13:10] Moved uploaded image to C:\laragon\www\seleccionar_menu2\includes/../img/IMG-20250330-WA001596387.jpg
+[2025-10-16 21:14:00] Found upload key image with original name: IMG-20250330-WA0015.jpg
+[2025-10-16 21:14:00] Moved uploaded image to C:\laragon\www\seleccionar_menu2\includes/../img/IMG-20250330-WA00155296.jpg
+[2025-10-16 21:18:35] instruction_sales.php started
+[2025-10-16 21:18:35] Request method: POST
+[2025-10-16 21:18:35] POST keys: select, brand, size, model, price, description, description_Article
+[2025-10-16 21:18:35] FILES keys: image
+[2025-10-16 21:18:35] Found upload key image with original name: IMG-20250701-WA0075.jpg
+[2025-10-16 21:18:35] Moved uploaded image to C:\laragon\www\seleccionar_menu2\includes/../img/IMG-20250701-WA007571427.jpg
+[2025-10-16 21:18:35] Shutdown fatal error: {"type":1,"message":"Uncaught mysqli_sql_exception: Incorrect integer value: 'shoes' for column 'type_article' at row 1 in C:\\laragon\\www\\seleccionar_menu2\\includes\\instruction_sales.php:144\nStack trace:\n#0 C:\\laragon\\www\\seleccionar_menu2\\includes\\instruction_sales.php(144): mysqli->query('INSERT INTO art...')\n#1 {main}\n  thrown","file":"C:\\laragon\\www\\seleccionar_menu2\\includes\\instruction_sales.php","line":144}
+[2025-10-16 21:22:41] instruction_sales.php started
+[2025-10-16 21:22:41] Request method: POST
+[2025-10-16 21:22:41] POST keys: select, brand, size, model, price, description, description_Article
+[2025-10-16 21:22:41] FILES keys: image
+[2025-10-16 21:22:41] Found upload key image with original name: IMG-20250701-WA0075.jpg
+[2025-10-16 21:22:41] Moved uploaded image to C:\laragon\www\seleccionar_menu2\includes/../img/IMG-20250701-WA007577759.jpg
+[2025-10-16 21:22:41] Shutdown fatal error: {"type":1,"message":"Uncaught mysqli_sql_exception: Incorrect integer value: 'shoes' for column 'type_article' at row 1 in C:\\laragon\\www\\seleccionar_menu2\\includes\\instruction_sales.php:144\nStack trace:\n#0 C:\\laragon\\www\\seleccionar_menu2\\includes\\instruction_sales.php(144): mysqli->query('INSERT INTO art...')\n#1 {main}\n  thrown","file":"C:\\laragon\\www\\seleccionar_menu2\\includes\\instruction_sales.php","line":144}
+[2025-10-16 21:22:41] instruction_sales.php started
+[2025-10-16 21:22:41] Request method: POST
+[2025-10-16 21:22:41] POST keys: select, brand, size, model, price, description, description_Article
+[2025-10-16 21:22:41] FILES keys: image
+[2025-10-16 21:22:41] Found upload key image with original name: IMG-20250701-WA0075.jpg
+[2025-10-16 21:22:41] Moved uploaded image to C:\laragon\www\seleccionar_menu2\includes/../img/IMG-20250701-WA007513887.jpg
+[2025-10-16 21:22:41] Shutdown fatal error: {"type":1,"message":"Uncaught mysqli_sql_exception: Incorrect integer value: 'shoes' for column 'type_article' at row 1 in C:\\laragon\\www\\seleccionar_menu2\\includes\\instruction_sales.php:144\nStack trace:\n#0 C:\\laragon\\www\\seleccionar_menu2\\includes\\instruction_sales.php(144): mysqli->query('INSERT INTO art...')\n#1 {main}\n  thrown","file":"C:\\laragon\\www\\seleccionar_menu2\\includes\\instruction_sales.php","line":144}
+[2025-10-16 21:22:44] instruction_sales.php started
+[2025-10-16 21:22:44] Request method: GET
+[2025-10-16 21:22:44] POST keys: 
+[2025-10-16 21:22:44] FILES keys: 
+[2025-10-16 21:24:58] instruction_sales.php started
+[2025-10-16 21:24:58] Request method: POST
+[2025-10-16 21:24:58] POST keys: select, brand, size, model, price, description, description_Article
+[2025-10-16 21:24:58] FILES keys: image
+[2025-10-16 21:24:58] Found upload key image with original name: IMG-20250829-WA0023.jpg
+[2025-10-16 21:24:58] Moved uploaded image to C:\laragon\www\seleccionar_menu2\includes/../img/IMG-20250829-WA002358037.jpg
+[2025-10-16 21:24:58] Shutdown fatal error: {"type":1,"message":"Uncaught mysqli_sql_exception: Incorrect integer value: 'shoes' for column 'type_article' at row 1 in C:\\laragon\\www\\seleccionar_menu2\\includes\\instruction_sales.php:155\nStack trace:\n#0 C:\\laragon\\www\\seleccionar_menu2\\includes\\instruction_sales.php(155): mysqli->query('INSERT INTO art...')\n#1 {main}\n  thrown","file":"C:\\laragon\\www\\seleccionar_menu2\\includes\\instruction_sales.php","line":155}
+[2025-10-16 21:25:09] instruction_sales.php started
+[2025-10-16 21:25:09] Request method: GET
+[2025-10-16 21:25:09] POST keys: 
+[2025-10-16 21:25:09] FILES keys: 
+[2025-10-16 21:26:34] instruction_sales.php started
+[2025-10-16 21:26:34] Request method: POST
+[2025-10-16 21:26:34] POST keys: select, brand, size, model, price, description, description_Article
+[2025-10-16 21:26:34] FILES keys: image
+[2025-10-16 21:26:34] Found upload key image with original name: Screenshot_20250319-112838.jpg
+[2025-10-16 21:26:34] Moved uploaded image to C:\laragon\www\seleccionar_menu2\includes/../img/Screenshot_20250319-11283857009.jpg
+[2025-10-16 21:26:34] Shutdown fatal error: {"type":1,"message":"Uncaught mysqli_sql_exception: Incorrect integer value: 'shoes' for column 'type_article' at row 1 in C:\\laragon\\www\\seleccionar_menu2\\includes\\instruction_sales.php:155\nStack trace:\n#0 C:\\laragon\\www\\seleccionar_menu2\\includes\\instruction_sales.php(155): mysqli->query('INSERT INTO art...')\n#1 {main}\n  thrown","file":"C:\\laragon\\www\\seleccionar_menu2\\includes\\instruction_sales.php","line":155}
+[2025-10-16 21:26:39] instruction_sales.php started
+[2025-10-16 21:26:39] Request method: GET
+[2025-10-16 21:26:39] POST keys: 
+[2025-10-16 21:26:39] FILES keys: 
+[2025-10-16 21:28:14] instruction_sales.php started
+[2025-10-16 21:28:14] Request method: POST
+[2025-10-16 21:28:14] POST keys: operator, brand, size, model, price, description, description_Article
+[2025-10-16 21:28:14] FILES keys: image
+[2025-10-16 21:28:14] Found upload key image with original name: IMG-20250407-WA0006.jpg
+[2025-10-16 21:28:14] Moved uploaded image to C:\laragon\www\seleccionar_menu2\includes/../img/IMG-20250407-WA000691088.jpg
+[2025-10-16 21:28:14] Shutdown fatal error: {"type":1,"message":"Uncaught mysqli_sql_exception: Incorrect integer value: 'shoes' for column 'type_article' at row 1 in C:\\laragon\\www\\seleccionar_menu2\\includes\\instruction_sales.php:155\nStack trace:\n#0 C:\\laragon\\www\\seleccionar_menu2\\includes\\instruction_sales.php(155): mysqli->query('INSERT INTO art...')\n#1 {main}\n  thrown","file":"C:\\laragon\\www\\seleccionar_menu2\\includes\\instruction_sales.php","line":155}
+[2025-10-16 21:28:46] instruction_sales.php started
+[2025-10-16 21:28:46] Request method: GET
+[2025-10-16 21:28:46] POST keys: 
+[2025-10-16 21:28:46] FILES keys: 
+[2025-10-16 21:31:11] instruction_sales.php started
+[2025-10-16 21:31:11] Request method: GET
+[2025-10-16 21:31:11] POST keys: 
+[2025-10-16 21:31:11] FILES keys: 
+[2025-10-16 21:31:32] instruction_sales.php started
+[2025-10-16 21:31:32] Request method: POST
+[2025-10-16 21:31:32] POST keys: operator, brand, size, model, price, description, description_Article
+[2025-10-16 21:31:32] FILES keys: image
+[2025-10-16 21:31:32] Found upload key image with original name: Screenshot_20250322-182752.jpg
+[2025-10-16 21:31:32] Moved uploaded image to C:\laragon\www\seleccionar_menu2\includes/../img/Screenshot_20250322-18275211579.jpg
+[2025-10-16 21:31:32] DB insert ok for article: 88 file: Screenshot_20250322-18275211579.jpg
